@@ -1,7 +1,6 @@
 
 /* =========================================
    STARTION BATCH 2
-   LOGO & PENGUMPULAN KARYA
    DARK FUTURISTIC BLUE THEME
 ========================================= */
 
@@ -74,7 +73,6 @@ body::before {
     content: "";
 
     position: fixed;
-
     width: 350px;
     height: 350px;
 
@@ -94,7 +92,6 @@ body::after {
     content: "";
 
     position: fixed;
-
     width: 400px;
     height: 400px;
 
@@ -131,6 +128,16 @@ body::after {
     border-bottom: 1px solid var(--border);
 }
 
+.FotoStartion {
+    width: 80px;
+    height: auto;
+
+    transform: translateY(25px);
+
+    background-color: white;
+    border-radius: 50%;
+}
+
 .logo {
     display: flex;
     align-items: center;
@@ -147,19 +154,12 @@ body::after {
     color: var(--blue-light);
 }
 
-.FotoStartion {
-    width: 80px;
-    height: auto;
-
-    transform: translateY(25px);
-
-    background-color: white;
-    border-radius: 50%;
-}
-
 .menu-link {
     color: #D5E5FA;
     text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.3s;
 }
 
 .LinkSelection {
@@ -170,7 +170,7 @@ body::after {
     align-items: center;
     justify-content: center;
 
-    font-size: 20px;
+    font-size: 24px;
     border-radius: 10px;
 
     background: rgba(38, 117, 216, 0.15);
@@ -182,6 +182,10 @@ body::after {
 .LinkSelection:hover {
     background: rgba(96, 165, 250, 0.25);
     transform: scale(1.1);
+}
+
+.menu-link:hover {
+    color: var(--blue-light);
 }
 
 
@@ -222,11 +226,24 @@ body::after {
     text-shadow: 0 0 15px rgba(96, 165, 250, 0.35);
 }
 
+.status-dot {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    background: #60A5FA;
+    border-radius: 50%;
+
+    margin-right: 7px;
+
+    box-shadow: 0 0 10px #60A5FA;
+}
+
 .heading h1 {
-    font-size: clamp(32px, 7vw, 55px);
+    font-size: clamp(40px, 8vw, 65px);
     font-weight: 800;
     letter-spacing: -2px;
-    line-height: 1.2;
 }
 
 .heading h1 span {
@@ -246,7 +263,7 @@ body::after {
     color: var(--muted);
     font-size: 13px;
     line-height: 1.8;
-    margin-top: 15px;
+    margin-top: 12px;
 }
 
 .heading-line {
@@ -266,54 +283,21 @@ body::after {
 
 
 /* =========================================
-   SECTION HEADING
+   SELECTION LINKS
 ========================================= */
 
-.section-heading {
-    text-align: center;
-    margin-bottom: 25px;
+.selection {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
 }
 
-.section-icon {
-    width: 48px;
-    height: 48px;
-
+.selection-card {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 17px;
 
-    margin: 0 auto 12px;
-
-    border-radius: 12px;
-
-    background: rgba(38, 117, 216, 0.15);
-    color: var(--blue-light);
-
-    font-size: 21px;
-}
-
-.section-heading h2 {
-    font-size: 19px;
-    font-weight: 700;
-
-    color: white;
-}
-
-.section-heading p {
-    font-size: 12px;
-    line-height: 1.8;
-
-    color: var(--muted);
-    margin-top: 7px;
-}
-
-
-/* =========================================
-   LOGO SECTION
-========================================= */
-
-.logo-section {
-    padding: 28px 24px;
+    padding: 19px 22px;
 
     background: linear-gradient(
         120deg,
@@ -321,56 +305,123 @@ body::after {
         rgba(12, 22, 39, 0.85)
     );
 
-    border: 1px solid rgba(96, 165, 250, 0.16);
-    border-radius: 15px;
-
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(96, 165, 250, 0.16);
+    border-radius: 12px;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
 
     box-shadow:
         0 5px 20px rgba(0, 0, 0, 0.15),
         inset 0 1px 0 rgba(255, 255, 255, 0.03);
 
-    margin-bottom: 45px;
+    transition: 0.3s;
 }
 
-.logo-preview {
-    width: 100%;
-    max-width: 230px;
-    height: 190px;
+.icon-box {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    margin: 0 auto 22px;
+    border-radius: 10px;
 
-    background: white;
-    border-radius: 14px;
+    background: rgba(38, 117, 216, 0.15);
+    color: var(--blue-light);
 
-    padding: 20px;
+    font-size: 18px;
 }
 
-.logo-preview img {
-    width: 100%;
-    height: 100%;
+.selection-card span {
+    flex: 1;
+}
 
-    object-fit: contain;
+.selection-card .arrow {
+    font-size: 12px;
+    color: #8299B9;
+    transition: 0.3s;
+}
+
+.selection-card:hover {
+    background: linear-gradient(
+        120deg,
+        rgba(31, 76, 130, 0.85),
+        rgba(16, 42, 86, 0.95)
+    );
+
+    border-color: rgba(96, 165, 250, 0.65);
+
+    box-shadow:
+        0 8px 30px rgba(38, 117, 216, 0.18),
+        0 0 15px rgba(38, 117, 216, 0.10);
+
+    transform: translateY(-4px);
+}
+
+.selection-card:hover .icon-box {
+    background: rgba(96, 165, 250, 0.2);
+}
+
+.selection-card:hover .arrow {
+    color: var(--blue-light);
+    transform: translate(3px, -3px);
 }
 
 
-/* DOWNLOAD BUTTON */
+/* =========================================
+   PENDAFTARAN
+========================================= */
 
-.download-button {
+.pendaftaran-card {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 15px;
+    cursor: default;
+}
+
+.pendaftaran-card > .icon-box {
+    margin: 0 auto;
+}
+
+.pendaftaran-card .pendaftaran-title {
+    display: block;
+    flex: none;
+
+    text-align: center;
+
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.pendaftaran-buttons {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
     gap: 12px;
+}
+
+.btn-gelombang {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
     width: 100%;
-    min-height: 50px;
+    min-height: 48px;
 
-    padding: 13px;
+    padding: 12px;
 
     background: linear-gradient(
         120deg,
@@ -384,13 +435,14 @@ body::after {
     color: white;
     text-decoration: none;
 
+    font-family: 'Poppins', sans-serif;
     font-size: 13px;
     font-weight: 600;
 
     transition: 0.3s ease;
 }
 
-.download-button:hover {
+.btn-gelombang:hover {
     background: linear-gradient(
         120deg,
         #60A5FA,
@@ -402,175 +454,6 @@ body::after {
     transform: translateY(-3px);
 
     box-shadow: 0 5px 20px rgba(38, 117, 216, 0.25);
-}
-
-
-/* =========================================
-   SUBMISSION SECTION
-========================================= */
-
-.submission-section {
-    margin-bottom: 35px;
-}
-
-.submission-list {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-
-/* SUBMISSION CARD */
-
-.submission-card {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-
-    padding: 18px;
-
-    background: linear-gradient(
-        120deg,
-        rgba(22, 43, 73, 0.75),
-        rgba(12, 22, 39, 0.85)
-    );
-
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-
-    border: 1px solid rgba(96, 165, 250, 0.16);
-    border-radius: 12px;
-
-    box-shadow:
-        0 5px 20px rgba(0, 0, 0, 0.15),
-        inset 0 1px 0 rgba(255, 255, 255, 0.03);
-
-    transition: 0.3s ease;
-}
-
-.submission-card:hover {
-    background: linear-gradient(
-        120deg,
-        rgba(31, 76, 130, 0.85),
-        rgba(16, 42, 86, 0.95)
-    );
-
-    border-color: rgba(96, 165, 250, 0.65);
-
-    box-shadow:
-        0 8px 30px rgba(38, 117, 216, 0.18);
-
-    transform: translateY(-4px);
-}
-
-
-/* SUBMISSION ICON */
-
-.submission-icon {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 11px;
-
-    background: rgba(38, 117, 216, 0.15);
-    color: var(--blue-light);
-
-    font-size: 20px;
-}
-
-
-/* SUBMISSION INFO */
-
-.submission-info {
-    flex: 1;
-}
-
-.submission-info h3 {
-    color: white;
-
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.submission-info p {
-    color: var(--muted);
-
-    font-size: 11px;
-    line-height: 1.7;
-
-    margin-top: 4px;
-}
-
-
-/* SUBMISSION BUTTON */
-
-.submission-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-
-    padding: 11px 13px;
-
-    background: rgba(38, 117, 216, 0.2);
-
-    border: 1px solid rgba(96, 165, 250, 0.3);
-    border-radius: 9px;
-
-    color: var(--blue-light);
-
-    font-size: 10px;
-    font-weight: 700;
-
-    text-decoration: none;
-    white-space: nowrap;
-
-    transition: 0.3s ease;
-}
-
-.submission-button:hover {
-    background: var(--blue);
-    color: white;
-
-    transform: translateY(-2px);
-}
-
-
-/* =========================================
-   INFORMATION
-========================================= */
-
-.information {
-    display: flex;
-    align-items: flex-start;
-    gap: 13px;
-
-    padding: 18px;
-
-    background: rgba(38, 117, 216, 0.09);
-
-    border: 1px solid rgba(96, 165, 250, 0.2);
-    border-radius: 12px;
-
-    margin-top: 30px;
-}
-
-.information i {
-    color: var(--blue-light);
-    font-size: 19px;
-    margin-top: 3px;
-}
-
-.information p {
-    color: var(--muted);
-
-    font-size: 11px;
-    line-height: 1.8;
 }
 
 
@@ -744,7 +627,7 @@ body::after {
 
 
 /* =========================================
-   RESPONSIVE MOBILE
+   RESPONSIVE - MOBILE
 ========================================= */
 
 @media screen and (max-width: 600px) {
@@ -780,8 +663,12 @@ body::after {
         font-size: 20px;
     }
 
+    .menu-link {
+        font-size: 10px;
+    }
 
-    /* MAIN */
+
+    /* MAIN CONTAINER */
 
     .container {
         width: 100%;
@@ -805,8 +692,8 @@ body::after {
     }
 
     .heading h1 {
-        font-size: clamp(29px, 8vw, 38px);
-        letter-spacing: -1px;
+        font-size: clamp(32px, 9vw, 42px);
+        letter-spacing: -1.5px;
     }
 
     .heading p {
@@ -816,75 +703,63 @@ body::after {
         padding: 0 3px;
     }
 
-
-    /* LOGO SECTION */
-
-    .logo-section {
-        padding: 23px 16px;
-        margin-bottom: 35px;
-    }
-
-    .section-heading h2 {
-        font-size: 16px;
-    }
-
-    .section-heading p {
-        font-size: 11px;
-    }
-
-    .logo-preview {
-        max-width: 200px;
-        height: 165px;
+    .heading-line {
+        margin-top: 20px;
     }
 
 
-    /* SUBMISSION */
+    /* SELECTION CARDS */
 
-    .submission-list {
+    .selection {
         gap: 12px;
     }
 
-    .submission-card {
-        flex-wrap: wrap;
-
-        padding: 14px;
-        gap: 11px;
-    }
-
-    .submission-icon {
-        width: 40px;
-        height: 40px;
-        min-width: 40px;
-
-        font-size: 17px;
-    }
-
-    .submission-info h3 {
-        font-size: 12px;
-    }
-
-    .submission-info p {
-        font-size: 10px;
-    }
-
-    .submission-button {
+    .selection-card {
         width: 100%;
+        min-height: 65px;
 
-        min-height: 42px;
-        margin-top: 3px;
+        padding: 12px 14px;
+        gap: 12px;
 
+        font-size: 12px;
+        border-radius: 11px;
+    }
+
+    .icon-box {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+
+        font-size: 16px;
+    }
+
+    .selection-card .arrow {
         font-size: 11px;
     }
 
 
-    /* INFORMATION */
+    /* PENDAFTARAN */
 
-    .information {
-        padding: 14px;
+    .pendaftaran-card {
+        align-items: stretch;
+        gap: 12px;
     }
 
-    .information p {
-        font-size: 10px;
+    .pendaftaran-card .pendaftaran-title {
+        font-size: 14px;
+    }
+
+    .pendaftaran-buttons {
+        gap: 10px;
+    }
+
+    .btn-gelombang {
+        min-height: 48px;
+
+        padding: 11px;
+
+        font-size: 12px;
+        border-radius: 10px;
     }
 
 
@@ -973,16 +848,21 @@ body::after {
         width: 40px;
     }
 
+    .menu-link {
+        font-size: 9px;
+    }
+
     .heading h1 {
-        font-size: 29px;
+        font-size: 32px;
     }
 
-    .submission-card {
+    .selection-card {
         padding: 11px;
+        font-size: 11px;
     }
 
-    .submission-button {
-        font-size: 10px;
+    .btn-gelombang {
+        font-size: 11px;
     }
 
 }
